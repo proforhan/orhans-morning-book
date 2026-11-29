@@ -49,9 +49,9 @@
     "featured_signature": "ed0734b54c87bc4d5fa5b1e75e0a092b85415c04181b36e420512adfe11151ff"
   },
   "fred_gdp_growth": {
-    "featured_mtime": 1787223750.401341,
-    "featured_at": "2026-08-20T11:02:34.662383+00:00",
-    "featured_signature": "7f2a19d981c515076df872cc9c39bfacad588b956cae0d581505a4ba170955ec"
+    "featured_signature": "701b7b9382918eed709e3a48f6e0368a7afb8f4a109f36389526dd1f503f5cb1",
+    "featured_data_date": "2026-07-01",
+    "featured_at": "2026-11-29T12:01:03.962909+00:00"
   },
   "fred_treasury_10y": {
     "featured_mtime": 1787482892.654737,
