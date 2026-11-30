@@ -54,8 +54,8 @@
     "featured_at": "2026-11-29T12:01:03.962909+00:00"
   },
   "fred_treasury_10y": {
-    "featured_mtime": 1787482892.654737,
-    "featured_at": "2026-08-23T11:01:34.928750+00:00",
-    "featured_signature": "4f5b1034886a102972e542201fe21e1aeb1c5c2d034acc7ed8ec173cda59a32d"
+    "featured_signature": "5e0489ae04451731f427737df8c2fd5bedde095e8b8f2bb3de91f5d167819599",
+    "featured_data_date": "2026-11-25",
+    "featured_at": "2026-11-30T12:02:05.545986+00:00"
   }
 }
